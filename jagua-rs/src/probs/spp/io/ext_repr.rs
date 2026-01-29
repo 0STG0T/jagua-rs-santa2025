@@ -28,6 +28,8 @@ pub struct ExtItem {
 pub struct ExtSPSolution {
     /// The strip width of the solution
     pub strip_width: f32,
+    /// The strip height of the solution
+    pub strip_height: f32,
     /// Layouts which compose the solution
     pub layout: ExtLayout,
     /// Sum of the area of the produced items divided by the sum of the area of the containers

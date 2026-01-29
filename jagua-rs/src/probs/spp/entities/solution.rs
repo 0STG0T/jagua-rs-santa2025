@@ -19,4 +19,10 @@ impl SPSolution {
     pub fn strip_width(&self) -> f32 {
         self.strip.width
     }
+    pub fn strip_height(&self) -> f32 {
+        self.strip.height
+    }
+    pub fn strip_max_dimension(&self) -> f32 {
+        self.strip.max_dimension()
+    }
 }

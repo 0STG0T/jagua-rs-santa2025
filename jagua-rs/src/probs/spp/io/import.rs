@@ -42,13 +42,13 @@ pub fn import_instance(importer: &Importer, ext_instance: &ExtSPInstance) -> Res
         .map(|(item, demand)| item.area() * *demand as f32)
         .sum::<f32>();
 
-    let fixed_height = ext_instance.strip_height;
+    let height = ext_instance.strip_height;
 
     // Initialize the base width for 100% density
-    let width = total_item_area / fixed_height;
+    let width = total_item_area / height;
 
     let base_strip = Strip::new(
-        fixed_height,
+        height,
         importer.cde_config,
         ShapeModifyConfig {
             offset: importer.shape_modify_config.offset,
@@ -65,6 +65,8 @@ pub fn import_instance(importer: &Importer, ext_instance: &ExtSPInstance) -> Res
 pub fn import_solution(instance: &SPInstance, ext_solution: &ExtSPSolution) -> SPSolution {
     let mut prob = SPProblem::new(instance.clone());
     prob.change_strip_width(ext_solution.strip_width);
+    // Import height for square optimization support
+    prob.change_strip_height(ext_solution.strip_height);
 
     for ext_placement in ext_solution.layout.placed_items.iter().cloned() {
         let item_id = ext_placement.item_id as usize;

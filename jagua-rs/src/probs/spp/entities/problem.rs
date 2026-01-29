@@ -35,6 +35,18 @@ impl SPProblem {
         self.layout.swap_container(self.strip.into());
     }
 
+    /// Modifies the height of the strip.
+    pub fn change_strip_height(&mut self, new_height: f32) {
+        self.strip.set_height(new_height);
+        self.layout.swap_container(self.strip.into());
+    }
+
+    /// Modifies both dimensions of the strip (for square optimization).
+    pub fn change_strip_dimensions(&mut self, new_width: f32, new_height: f32) {
+        self.strip.set_dimensions(new_width, new_height);
+        self.layout.swap_container(self.strip.into());
+    }
+
     /// Shrinks the strip to the minimum width that fits all items.
     pub fn fit_strip(&mut self) {
         let feasible_before = self.layout.is_feasible();
@@ -128,6 +140,14 @@ impl SPProblem {
 
     pub fn strip_width(&self) -> f32 {
         self.strip.width
+    }
+
+    pub fn strip_height(&self) -> f32 {
+        self.strip.height
+    }
+
+    pub fn strip_max_dimension(&self) -> f32 {
+        self.strip.max_dimension()
     }
 }
 
