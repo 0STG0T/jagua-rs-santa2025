@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1769729748027,
+  "lastUpdate": 1769734351723,
   "repoUrl": "https://github.com/0STG0T/jagua-rs-santa2025",
   "entries": {
     "Performance Tracker": [
@@ -77,6 +77,84 @@ window.BENCHMARK_DATA = {
             "name": "cde_detect_1k/5",
             "value": 217528,
             "range": "± 3058",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "ostgot116@gmail.com",
+            "name": "Asgat Akmaev",
+            "username": "0STG0T"
+          },
+          "committer": {
+            "email": "ostgot116@gmail.com",
+            "name": "Asgat Akmaev",
+            "username": "0STG0T"
+          },
+          "distinct": true,
+          "id": "579d1d0e2f1c689bdbb49ca453d4c429d9caba54",
+          "message": "Code cleanup in import_solution\n\nMinor formatting change (no functional changes)",
+          "timestamp": "2026-01-30T03:49:20+03:00",
+          "tree_id": "c30566aaf1a04f510d867b3cc4fa9faa2485e4b7",
+          "url": "https://github.com/0STG0T/jagua-rs-santa2025/commit/579d1d0e2f1c689bdbb49ca453d4c429d9caba54"
+        },
+        "date": 1769734347626,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "cde_collect_1k/3",
+            "value": 2284227,
+            "range": "± 107531",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_collect_1k/4",
+            "value": 2657020,
+            "range": "± 164218",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_collect_1k/5",
+            "value": 2802753,
+            "range": "± 214517",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_update_1k/3",
+            "value": 2598788,
+            "range": "± 287418",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_update_1k/4",
+            "value": 4534420,
+            "range": "± 516336",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_update_1k/5",
+            "value": 8014578,
+            "range": "± 196707",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_detect_1k/3",
+            "value": 243640,
+            "range": "± 6216",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_detect_1k/4",
+            "value": 219712,
+            "range": "± 4508",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_detect_1k/5",
+            "value": 216767,
+            "range": "± 2980",
             "unit": "ns/iter"
           }
         ]
